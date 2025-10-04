@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Durga Puja Fashion Fiesta</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<div class="topnav" id="myTopnav">
+  <a href="#home" class="active">Home</a>
+  <a href="#details">Details</a>
+  <a href="#contact">Contact</a>
+  <a href="#about">About</a>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+</a>
+</div>
+    <input type="number" id="a">
+   <button onclick="search()">search</button>
+   <div id="c"></div>
+  <script>
+    function search(){
+        var data=document.getElementById("a").value
+        fetch(`https://fakestoreapi.com/products/${data}`)
+        .then(b=>b.json())
+        .then(d=>{
+            document.getElementById("c").innerHTML=`
+            <img src="${d.image}" height="100px">
+            <h1>${d.title}</h1><price height="5px">($${d.price})</price>
+
+        `
+    })
+}
+</script>
+<div id="d">
+    
+    <div class="card-container product">
+        <-- <div class="product-list">
+                <div class="productImg">
+                    <img src="./logo/pexels-madebymath-90946.jpg" alt="">
+                    <div class="hover-effect">
+                        <i class="heart1 fa-regular fa-heart" style="color: #c70f0f;"></i>
+                        <i class="heart2 hidden fa-solid fa-heart" style="color: #c70f0f;"></i>
+                    </div>
+                </div>
+                <div class="short-info">
+                    <h5>category</h5> <span>&#9733 4.5</span>
+                </div>
+                <h3>Product Title</h3>
+                <div class="price-cart-container">
+                    <span class="price">$99.99</span>
+                    <span class="add-to-cart"> <i class="fa-solid fa-cart-plus"></i>
+                    </span>
+                </div>
+            </div> -->
+
+    </div>
+     <!-- Special Thanks -->
+        <div class="about-container about-thanks">
+            <div class="thanks-logo">
+                <img src="./ggi-logo.png" width="100px" alt="Global Group of Institutions Logo" />
+            </div>
+            <h3>Special Thanks</h3>
+            <p>
+                This project is proudly developed as part of our Web Development course at
+                <strong>Global Group Of Institutions</strong>. We extend our heartfelt gratitude
+                to our professors and the institution for their invaluable guidance and support
+                in making this project a reality.
+            </p>
+        </div>
+    <!-- Contact us section -->
+    <section class="contact" id="contact-page">
+        <div class="left-container">
+            <h2 class="title">Always Here For You</h2>
+            <div class="sub-title">
+                <p>Your feedback is important to us. Please reach out with any questions or concerns.</p>
+                <p>we're always here to help you.</p>
+            </div>
+            <form action="#" method="post">
+                <label for="name"><i class="fa-solid fa-user"></i> Name:</label>
+                <input type="text" id="name" name="name" required><hr>
+
+                <label for="email"><i class="fa-solid fa-envelope"></i> Email:</label>
+                <input type="email" id="email" name="email" required><hr>
+
+                <label for="mobile-number"><i class="fa-solid fa-phone"></i> Mobile Number:</label>
+                <input type="tel" id="mobile-number" name="mobile-number" required><hr>
+                
+                <label for="message"><i class="fa-solid fa-comment"></i> Message:</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <button style="float: right;" class="submit-btn">
+                    Submit
+                </button>
+        </div>
+        <div class="right-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d28423.742028653847!2d87.87302573704358!3d22.171425613891437!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a02eb79d376d9ef%3A0x612b8c944601dbb2!2sKhiristala%20Market!5e0!3m2!1sen!2sin!4v1759053321267!5m2!1sen!2sin"
+                width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+            <div class="contact-list">
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h4>Phone</h4>
+                    <p>+91 8967917662</p>
+                </div>
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h4>Email</h4>
+                    <p> debendramondal38@gmail.com</p>
+                </div>
+                <div class="contact-item">
+                    <div class="icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <h4>Address</h4>
+                    <p>Haldia Municipality, Bhabanipur, Purba Medinipur</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
